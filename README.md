@@ -1,4 +1,4 @@
-# Hi, I'm Bhanu Prakash 👋
+# Hi, I'm Bhanu Prakash Gopularam 👋
 
 I build and evaluate applied ML and LLM systems, and ship them as demos you can try. I focus on honest evaluation: real numbers, limitations and error analysis, Agentic AI Engineering
 
