@@ -13,11 +13,9 @@ I build and evaluate applied ML and LLM systems, and ship them as demos you can 
 
 ## 🧰 What I work on
 - Fine-tuning (LoRA) and evaluation of language models
-- RAG and agents with LangGraph
 - Model monitoring and drift detection
-- Small, reproducible, well-documented projects
-- AI Engineering
-- Agentic AI Systems
+- RAG, Graph Based Workflows, LangGraph
+- Agentic AI Systems, Observability and Evals 
 
 ## 🎓 Certifications
 - **Hugging Face Agents Course**: Certificate of Excellence (2026-11-11). Final project: [GAIA Agent](https://huggingface.co/spaces/bhanuprakashg/Final_Assignment_Template), a LangGraph ReAct agent with Gemini and tools.
